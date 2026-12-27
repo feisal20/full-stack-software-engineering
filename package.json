@@ -1,0 +1,13 @@
+{
+  "name": "full-stack-software-engineering",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Week 0 cohort introduction assignment",
+  "scripts": {
+    "cohort": "tsx cohort/Abdinoor20.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
